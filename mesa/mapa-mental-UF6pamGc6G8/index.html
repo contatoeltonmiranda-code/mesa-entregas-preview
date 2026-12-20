@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+  <meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0A0A0F">
+<title>Mapa mental: quanto custa faturar R$ 350 mil por mês</title>
+<meta name="description" content="Mapa mental do vídeo de Bruna Della Flora: os 4 preços de faturar R$ 350 mil por mês (tempo, dinheiro, descarte e renúncia) e se vale pagar o preço.">
+<style>
+:root{
+  --bg:#0A0A0F;
+  --card:#13131B;
+  --line:#2A2A38;
+  --txt:#F4F4F8;
+  --mut:#B4B4C4;
+  --v:#8B5CF6;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--txt);
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px;
+  line-height:1.45;
+}
+a{color:#C4B5FD}
+a:hover{color:#fff}
+
+.topo{
+  max-width:1280px;
+  margin:0 auto;
+  padding:20px 24px 4px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px 18px;
+  align-items:center;
+  justify-content:space-between;
+  font-size:.9rem;
+  color:var(--mut);
+}
+.topo .tag{
+  background:var(--v);
+  color:var(--bg);
+  font-weight:700;
+  padding:4px 12px;
+  border-radius:999px;
+  letter-spacing:.02em;
+}
+.topo nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+
+.mapa-wrap{max-width:1280px;margin:0 auto;padding:12px 24px 40px}
+
+.mapa{
+  position:relative;
+  display:grid;
+  grid-template-columns:5fr 3fr 5fr;
+  grid-template-rows:repeat(3,1fr);
+  align-items:center;
+}
+.liga{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:0;
+  pointer-events:none;
+}
+.liga path{
+  fill:none;
+  stroke-width:3;
+  stroke-linecap:round;
+  vector-effect:non-scaling-stroke;
+}
+
+.centro{
+  grid-column:2;
+  grid-row:1 / span 3;
+  justify-self:center;
+  align-self:center;
+  position:relative;
+  z-index:2;
+  width:min(calc(100% - 36px),270px);
+  aspect-ratio:1;
+  border-radius:50%;
+  background:var(--v);
+  color:var(--bg);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:8%;
+  outline:2px solid var(--v);
+  outline-offset:8px;
+}
+.centro h1{
+  margin:0;
+  font-size:clamp(1rem,1.7vw,1.4rem);
+  line-height:1.15;
+  font-weight:700;
+}
+.centro h1 .big{
+  display:block;
+  font-size:1.65em;
+  font-weight:800;
+  letter-spacing:-.02em;
+  margin:4px 0;
+}
+.centro .sub{
+  margin:10px 0 0;
+  font-size:.82rem;
+  font-weight:600;
+}
+
+.ramo{
+  position:relative;
+  z-index:2;
+  margin:10px 0;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-top:4px solid var(--cor);
+  border-radius:16px;
+  padding:16px 20px 18px;
+}
+.ramo.r1{grid-column:1;grid-row:1;--cor:#22D3EE}
+.ramo.r2{grid-column:1;grid-row:2;--cor:#34D399}
+.ramo.r3{grid-column:1;grid-row:3;--cor:#FB923C}
+.ramo.r4{grid-column:3;grid-row:1;--cor:#F472B6}
+.ramo.r5{grid-column:3;grid-row:2;--cor:#FACC15}
+.ramo.r6{grid-column:3;grid-row:3;--cor:#A78BFA}
+
+.ramo.r1::after,.ramo.r2::after,.ramo.r3::after,
+.ramo.r4::after,.ramo.r5::after,.ramo.r6::after{
+  content:"";
+  position:absolute;
+  top:50%;
+  width:14px;
+  height:14px;
+  margin-top:-7px;
+  border-radius:50%;
+  background:var(--cor);
+}
+.ramo.r1::after,.ramo.r2::after,.ramo.r3::after{right:-7px}
+.ramo.r4::after,.ramo.r5::after,.ramo.r6::after{left:-7px}
+
+.ramo-cab{display:flex;align-items:center;gap:12px}
+.ico{
+  flex:none;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  background:var(--cor);
+  display:grid;
+  place-items:center;
+}
+.ico svg{
+  width:24px;
+  height:24px;
+  fill:none;
+  stroke:var(--bg);
+  stroke-width:2;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.kicker{
+  display:block;
+  font-size:.75rem;
+  text-transform:uppercase;
+  letter-spacing:.08em;
+  color:var(--mut);
+}
+.ramo h2{
+  margin:0;
+  font-size:1.35rem;
+  line-height:1.15;
+  color:var(--cor);
+}
+.stat{
+  margin:12px 0 8px;
+  font-size:1.2rem;
+  font-weight:700;
+  line-height:1.2;
+}
+.ramo ul{
+  margin:0;
+  padding:0;
+  list-style:none;
+  display:grid;
+  gap:6px;
+}
+.ramo li{
+  position:relative;
+  padding-left:18px;
+  font-size:.95rem;
+  color:#DCDCE8;
+}
+.ramo li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.55em;
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:var(--cor);
+}
+
+.rodape{
+  max-width:1280px;
+  margin:0 auto;
+  padding:0 24px 40px;
+  font-size:.85rem;
+  color:var(--mut);
+}
+.rodape p{margin:4px 0}
+
+@media (max-width:979px){
+  .mapa-wrap{padding:8px 16px 32px}
+  .topo{padding:16px 16px 4px}
+  .rodape{padding:0 16px 32px}
+  .mapa{
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:16px;
+  }
+  .mapa::before{
+    content:"";
+    position:absolute;
+    left:14px;
+    top:0;
+    bottom:24px;
+    width:3px;
+    background:var(--line);
+    z-index:0;
+  }
+  .liga{display:none}
+  .centro{
+    width:100%;
+    aspect-ratio:auto;
+    border-radius:24px;
+    padding:24px 20px;
+    outline:none;
+  }
+  .centro h1{font-size:1.25rem}
+  .centro h1 .big{font-size:2.1rem}
+  .ramo{
+    margin:0 0 0 36px;
+    padding:14px 16px 16px;
+  }
+  .ramo::before{
+    content:"";
+    position:absolute;
+    left:-22px;
+    top:28px;
+    width:22px;
+    height:3px;
+    background:var(--cor);
+  }
+  .ramo.r1::after,.ramo.r2::after,.ramo.r3::after,
+  .ramo.r4::after,.ramo.r5::after,.ramo.r6::after{
+    left:-29px;
+    right:auto;
+    top:29px;
+    margin-top:-7px;
+  }
+  .ramo h2{font-size:1.2rem}
+  .stat{font-size:1.1rem}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <span class="tag">Mapa mental</span>
+  <nav aria-label="Atalhos">
+    <a href="https://www.youtube.com/watch?v=UF6pamGc6G8" target="_blank" rel="noopener">Ver o vídeo original</a>
+  </nav>
+</header>
+
+<main class="mapa-wrap">
+  <div class="mapa">
+
+    <svg class="liga" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <path d="M50 50 C44 50 44 16.67 38.46 16.67" stroke="#22D3EE"/>
+      <path d="M50 50 L38.46 50" stroke="#34D399"/>
+      <path d="M50 50 C44 50 44 83.33 38.46 83.33" stroke="#FB923C"/>
+      <path d="M50 50 C56 50 56 16.67 61.54 16.67" stroke="#F472B6"/>
+      <path d="M50 50 L61.54 50" stroke="#FACC15"/>
+      <path d="M50 50 C56 50 56 83.33 61.54 83.33" stroke="#A78BFA"/>
+    </svg>
+
+    <div class="centro">
+      <h1>Quanto custa faturar <span class="big">R$ 350 mil</span> por mês</h1>
+      <p class="sub">Os 4 preços que a Bruna paga</p>
+    </div>
+
+    <section class="ramo r1" aria-labelledby="t1">
+      <div class="ramo-cab">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+        </span>
+        <div>
+          <span class="kicker">Preço 1</span>
+          <h2 id="t1">Tempo</h2>
+        </div>
+      </div>
+      <p class="stat">47 h por semana</p>
+      <ul>
+        <li>18 calls por semana, de terça a quinta</li>
+        <li>6 h por semana para o YouTube</li>
+        <li>Hora bruta perto de R$ 2.000</li>
+      </ul>
+    </section>
+
+    <section class="ramo r2" aria-labelledby="t2">
+      <div class="ramo-cab">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.6 9.3c-.6-.8-1.600-1.300-2.600-1.300-1.400 0-2.500.8-2.500 2s1 1.700 2.500 2 2.500.8 2.500 2-1.100 2-2.500 2c-1 0-2-.5-2.600-1.300M12 6v2m0 8v2"/></svg>
+        </span>
+        <div>
+          <span class="kicker">Preço 2</span>
+          <h2 id="t2">Dinheiro</h2>
+        </div>
+      </div>
+      <p class="stat">Margem de 78% a 82%</p>
+      <ul>
+        <li>Custos: tráfego, equipe e ferramentas</li>
+        <li>Time de 5 pessoas e meia</li>
+        <li>Faturar não é lucrar</li>
+      </ul>
+    </section>
+
+    <section class="ramo r3" aria-labelledby="t3">
+      <div class="ramo-cab">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 5h16l-6 8v5l-4 2v-7z"/></svg>
+        </span>
+        <div>
+          <span class="kicker">Preço 3</span>
+          <h2 id="t3">Descarte</h2>
+        </div>
+      </div>
+      <p class="stat">1 a 2 anúncios em 30 prestam</p>
+      <ul>
+        <li>Meta de meio milhão: 30 anúncios novos por semana</li>
+        <li>Cerca de 110 em 120 conteúdos por mês saem do ar</li>
+        <li>O que pesa é a copy: saber se vender</li>
+      </ul>
+    </section>
+
+    <section class="ramo r4" aria-labelledby="t4">
+      <div class="ramo-cab">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+        </span>
+        <div>
+          <span class="kicker">Preço 4</span>
+          <h2 id="t4">Renúncia</h2>
+        </div>
+      </div>
+      <p class="stat">Domingo gravando vídeo</p>
+      <ul>
+        <li>Antes, saber para onde quer ir</li>
+        <li>Sem destino, o negócio paga como renda extra</li>
+        <li>Abrir mão hoje para colher lá na frente</li>
+      </ul>
+    </section>
+
+    <section class="ramo r5" aria-labelledby="t5">
+      <div class="ramo-cab">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M2 7h5l5 11 5-11h5"/></svg>
+        </span>
+        <div>
+          <span class="kicker">Ideia de Seth Godin</span>
+          <h2 id="t5">O buraco</h2>
+        </div>
+      </div>
+      <p class="stat">O buraco filtra quem desiste</p>
+      <ul>
+        <li>Todo projeto começa animado, depois nasce o buraco</li>
+        <li>Quanto maior o buraco, maior o prêmio</li>
+        <li>Se o rumo está errado, desistir cedo</li>
+      </ul>
+    </section>
+
+    <section class="ramo r6" aria-labelledby="t6">
+      <div class="ramo-cab">
+        <span class="ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M5 7h14M5 7l-3 7a3 3 0 0 0 6 0L5 7zM19 7l-3 7a3 3 0 0 0 6 0l-3-7z"/></svg>
+        </span>
+        <div>
+          <span class="kicker">Decisão final</span>
+          <h2 id="t6">Vale o preço?</h2>
+        </div>
+      </div>
+      <p class="stat">Para ela, vale</p>
+      <ul>
+        <li>O prêmio é maior que o preço?</li>
+        <li>Topa pagar por 3 a 4 anos?</li>
+        <li>Meta de R$ 10 mil ou R$ 50 mil: cada uma tem seu preço</li>
+      </ul>
+    </section>
+
+  </div>
+</main>
+
+<footer class="rodape">
+  <p>Fonte: vídeo "Eu faturo R$ 350k/mês. Esse foi o preço que paguei", canal Bruna Della Flora.</p>
+  <p>Números ditos pela própria Bruna no vídeo, sem auditoria. Resumo feito a partir da legenda automática.</p>
+</footer>
+
+</body>
+</html>
